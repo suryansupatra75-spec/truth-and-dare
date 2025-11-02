@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Truth or Dare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Truth or Dare</h1>
+
+    <div id="setup">
+      <input type="text" id="playerNames" placeholder="Enter player names separated by commas (or just one for solo)" />
+      <button onclick="addPlayers()">Start Game</button>
+
+      <h3>Add Custom Truth</h3>
+      <input type="text" id="truthInput" placeholder="Your truth question" />
+      <button onclick="addCustomPrompt('truth')">Add Truth</button>
+
+      <h3>Add Custom Dare</h3>
+      <input type="text" id="dareInput" placeholder="Your dare challenge" />
+      <button onclick="addCustomPrompt('dare')">Add Dare</button>
+    </div>
+
+    <div id="gameArea" style="display:none;">
+      <p id="currentPlayer"></p>
+      <button onclick="choose('truth')">Truth</button>
+      <button onclick="choose('dare')">Dare</button>
+      <p id="result"></p>
+      <p id="timer" style="font-weight: bold;"></p>
+      <div id="scoreboard"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
